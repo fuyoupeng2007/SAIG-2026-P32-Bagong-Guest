@@ -1,0 +1,245 @@
+.stay32 .read32 {
+  margin: 10px 0;
+  max-width: 100%;
+  color: #163d36;
+}
+.stay32 .read32 section {
+  line-height: 1.94;
+  padding: 16px 4px;
+  border-bottom: 1px solid #dedccd;
+  scroll-margin-top: 76px;
+}
+.stay32 .read32 p,
+.stay32 .reader32 section p {
+  font-size: 16px;
+  color: #253b37;
+  line-height: 1.94;
+  margin: 9px 0 12px;
+}
+.stay32 .read32 h4 {
+  font:
+    700 18px/1.5 Georgia,
+    serif;
+  margin: 0;
+  color: #184037;
+}
+.stay32 .read32 > button,
+.stay32 .modal32 button,
+.stay32 .settings32 button {
+  background: #fffdf5;
+  border: 1px solid #dcd9c5;
+  color: #174238;
+  border-radius: 10px;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 12px;
+  min-height: 36px;
+  text-decoration: none;
+}
+
+.stay32 .modal32 {
+  margin: auto;
+  border: 1px solid #dcd9c5;
+  max-width: min(94vw, 540px);
+  width: 100%;
+  max-height: 88dvh;
+  border-radius: 18px;
+  background: #fffdf8;
+  box-shadow: 0 18px 72px #12373033;
+  color: #163d36;
+  padding: 0 clamp(14px, 3vw, 24px) 22px;
+  line-height: 1.7;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+}
+.stay32 .modal32::backdrop {
+  background: #0e2f2bb0;
+}
+.stay32 .modal32 header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  background: #fffdf8;
+  border-bottom: 1px solid #ddd9cb;
+  gap: 10px;
+  margin: 0 0 12px;
+}
+.stay32 .modal32 h2 {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.4;
+}
+.stay32 .modal32 .primary32,
+.stay32 .settings32 button {
+  background: #153f35;
+  color: white;
+}
+.stay32 .modal32 p,
+.stay32 .settings32 p {
+  color: #465f56;
+  margin: 10px 0;
+  font-size: 14px;
+}
+.stay32 .modal32 textarea,
+.stay32 .settings32 input,
+.stay32 .reader32 select {
+  padding: 12px 14px;
+  color: #153f35;
+  background: white;
+  font: inherit;
+  width: 100%;
+  border: 1px solid #c4c5af;
+  border-radius: 10px;
+  display: block;
+  margin: 7px 0;
+  resize: vertical;
+}
+.stay32 .modal32 .note32 {
+  white-space: pre-wrap;
+  background: #f4f1e8;
+  padding: 14px;
+  border-radius: 10px;
+}
+.stay32 .modal32 output,
+.stay32 .settings32 output {
+  display: block;
+  font-weight: 600;
+  margin-top: 8px;
+}
+.stay32 .modal32 button:disabled {
+  opacity: 0.5;
+}
+.stay32 .modal32 [role="alert"] {
+  color: #92391d;
+}
+
+.stay32 .modal32 a:not(.primary32),
+.stay32 .settings32 a {
+  color: #903f26;
+  font-size: 14px;
+}
+.stay32 .reader32 {
+  max-width: min(94vw, 740px);
+}
+.stay32 .settings32 {
+  padding: 14px;
+  margin: 14px 0;
+  border: 1px solid #dcd9c5;
+  border-radius: 12px;
+  background: #fff;
+}
+.stay32 .settings32 summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+.stay32 .settings32 form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.stay32 .settings32 input {
+  max-width: 340px;
+  flex: 1;
+  min-width: 160px;
+}
+.stay32 .settings32 a {
+  margin-right: 12px;
+}
+.stay32 .compose32 small {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.stay32 .compose32 .net32,
+.stay32 .online32 button {
+  padding: 3px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  line-height: 1.45;
+  background: #e0ede6;
+  color: #17453b;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid #bfd8cd;
+}
+.stay32 .compose32 .net32 {
+  margin-left: auto;
+}
+.stay32 .compose32 .net32[aria-pressed="false"] {
+  background: #f7f4ee;
+  color: #655747;
+  border-color: #ddd5cb;
+}
+.stay32 .online32 .sources32 {
+  align-items: center;
+}
+.stay32 .noteForm32 {
+  border-top: 1px solid #cdded2;
+  margin-top: 12px;
+  padding-top: 12px;
+  display: grid;
+  gap: 8px;
+  color: #153f35;
+}
+.stay32 .noteForm32 label {
+  font-size: 14px;
+  font-weight: 600;
+}
+.stay32 .noteForm32 > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.stay32 .noteForm32 textarea {
+  flex: 1;
+  min-width: 0;
+  background: #fff;
+  border: 1px solid #adc6b9;
+  border-radius: 12px;
+  resize: vertical;
+  font: inherit;
+  font-size: 15px;
+  line-height: 1.6;
+  padding: 9px 12px;
+  color: #183e35;
+}
+.stay32 .noteForm32 textarea:focus {
+  outline: 2px solid #256b55;
+  outline-offset: 2px;
+}
+.stay32 .noteForm32 small {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  font-size: 13px;
+  color: #39594f;
+  line-height: 1.5;
+}
+.stay32 .noteForm32 small[role="alert"] {
+  color: #8b381e;
+}
+.stay32 .noteForm32 button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+@media (max-width: 520px) {
+  .stay32 .noteForm32 > div {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .stay32 .noteForm32 textarea {
+    flex: auto;
+    min-height: 72px;
+  }
+}
