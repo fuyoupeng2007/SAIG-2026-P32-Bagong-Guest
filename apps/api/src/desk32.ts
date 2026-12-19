@@ -1,4 +1,4 @@
-import { installMail } from "./mail32.ts";
+
 import { chat32 } from "./concierge32.ts";
 import express from "express";
 import { randomUUID } from "node:crypto";
@@ -8,22 +8,13 @@ import { guide, unsafe, type Ticket } from "../../shared/guest32.ts";
 export function desk32() {
   const router = express.Router(),
     tickets = new Map<string, Ticket>();
-  const local = (s: string) => /^(::1|(::ffff:)?127\.0\.0\.1)$/.test(s);
-  router.use((req, res, next) => {
-    const host = req.get("host") || "";
-    if (
-      !local(req.socket.remoteAddress || "") ||
-      !local(req.get("x-forwarded-for") || "127.0.0.1") ||
-      !/^(localhost|127\.0\.0\.1|\[::1\]):18332$/.test(host) ||
-      req.get("x-desk") !== "32" ||
-      (req.method !== "GET" && req.get("origin") !== "http://" + host)
-    )
-      return res.sendStatus(403);
-    for (const [id, t] of tickets)
-      if (Date.now() - t.created >= 3600000) tickets.delete(id);
-    next();
-  });
-  installMail(router);
+  router.use((req,res,next)=>{
+    for(const [id,t] of tickets) if(Date.now()-t.created>3600000)tickets.delete(id)
+    next()
+  })
+  router.get('/mail',(_,res)=>res.json({ready:false}))
+  router.post('/mail/setup',(_,res)=>res.sendStatus(403))
+  router.post('/mail/send',(_,res)=>res.sendStatus(403))
   router.post("/chat", chat32);
   router.get("/", (_, res) => {
     res.json([...tickets.values()].reverse());

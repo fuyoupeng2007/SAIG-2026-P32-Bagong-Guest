@@ -130,7 +130,7 @@ function Desk({ l }: { l: Lang }) {
           ? "Local demonstration · Only the subject and language reach this desk. Tickets expire after an hour."
           : "本机演示 · 仅接收主题和语言。工单一小时后失效，回复中请勿索取个人信息。"}
       </p>
-      {settings && <MailSetup l={l} />}
+      
       <div role="status">
         {failed
           ? l
